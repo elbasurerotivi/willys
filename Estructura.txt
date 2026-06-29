@@ -1,0 +1,36 @@
+WillysAdmin/
+
+│
+├── index.html
+│
+├── css/
+│      estilos.css
+│      dashboard.css
+│      ventas.css
+│      stock.css
+│      productos.css
+│      responsive.css
+│
+├── js/
+│      firebase.js
+│      app.js
+│      dashboard.js
+│      ventas.js
+│      stock.js
+│      productos.js
+│      utilidades.js
+│
+├── paginas/
+│      dashboard.html
+│      ventas.html
+│      stock.html
+│      productos.html
+│      compras.html
+│      gastos.html
+│      empleados.html
+│      clientes.html
+│      configuracion.html
+│
+├── imagenes/
+│
+└── iconos/
